@@ -1,0 +1,98 @@
+
+<html>
+<head>
+    <title>Fz - Developer - skinmenu -ui</title>
+    <link rel="stylesheet" href="index.css">
+    <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css" integrity="sha512-KfkfwYDsLkIlwQp6LFnl8zNdLGxu9YAA1QvwINks4PhcElQSvqcyVLLD9aMhXd13uQjoXtEKNosOWaZqXgel0g==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+	<script src="nui://game/ui/jquery.js" type="text/javascript"></script>
+    <script src="https://code.iconify.design/iconify-icon/1.0.1/iconify-icon.min.js"></script>
+</head>
+<body>
+	<script src="./config.js"></script>
+
+    <div class="ui">
+
+    <div class="box-container">
+        <div class="boxslider">
+            <input  type="range" id="slider" min="0" max="360" value="0" class="slider">
+        </div>
+        <div class="header-container-skinmenu">
+            <ion-icon name="list" class="list-icon" style="color: rgb(0, 191, 239);"></ion-icon>&nbsp;<div class="text-skin-1">SKIN MENU</div>
+            
+        </div>
+        <div class="container-skinmenu" onclick="audio1.play();">
+            <div class="Body-Cloth BB" onclick="redhat()">
+                <i class="fab fa-redhat" ></i>
+            </div>
+
+            <div class="Head-Cloth BB" onclick="tshirt()">
+                <i class="fas fa-tshirt"></i>
+            </div>
+            <div class="trousers-Cloth BB" onclick="trousers()">
+                <iconify-icon icon="game-icons:trousers"></iconify-icon>
+             </div>
+            <div class="Leg-Cloth BB" onclick="hand()">
+                <i class="fa-solid fa-shoe-prints"></i>
+            </div>
+            <div class="Reset-Skin BB" onclick="Reset()">
+                <i class="fa-solid fa-arrows-spin"></i>
+            </div>
+        </div>
+        <div class="header-container-skin">
+            <ion-icon name="list" class="list-icon-skin" style="color: rgb(0, 191, 239);"></ion-icon>&nbsp;<div class="text-skin">SKIN MENU</div>
+        </div>
+        <div class="container-skin">
+            <div class="item-list">
+                <div class="name-skin">Color</div>
+                <i class="fa-solid fa-angle-left" ></i>
+                <input type="number" class="input-filed">
+                <i class="fa-solid fa-angle-right" ></i>
+            </div>
+            <div class="item-list">
+                <div class="name-skin">Lipstick</div>
+                <i class="fa-solid fa-angle-left" ></i>
+                <input type="number" class="input-filed">
+                <i class="fa-solid fa-angle-right" ></i>
+            </div>
+        </div>
+
+            <div class="Buttonbuy" onclick="Buttonbuy(); audio.play();">
+              &nbsp;<div class="text-confrim">CONFRIM</div>
+            </div>
+
+            
+            <div class="Cancel" onclick="cancel(); audio5.play();">
+                &nbsp;<div class="text-cancel">CANCEL</div>
+              </div>
+      
+    </div>
+</div>
+    <script src="./index.js"></script>
+
+    <script type="text/javascript">
+        const audio = new Audio();
+        audio.src = "td.wav";
+        audio.volume = 0.5;
+
+        const audio1 = new Audio();
+        audio1.src = "t.wav";
+        audio1.volume = 0.5;
+
+        const audio3 = new Audio();
+        audio3.src = "open.wav";
+        audio3.volume = 0.0;
+
+        const audio2 = new Audio();
+        audio2.src = "click.mp3";
+        audio2.volume = 0.5;
+
+        const audio5 = new Audio();
+        audio5.src = "cancel.wav";
+        audio5.volume = 0.5;
+        
+   </script>
+
+</body>
+</html>
